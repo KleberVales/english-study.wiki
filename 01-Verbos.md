@@ -46,4 +46,24 @@ Indica posse, relacionamentos, características ou experiências.
 
 💡 Nota: Em contextos informais (especialmente no inglês britânico), é muito comum usar have got com o mesmo sentido: "I've got a problem" = "I have a problem".
 
+## 2.2 Como Verbo Auxiliar (Tempos Verbais Perfeitos)
+
+Usa-se o have (ou has para he/she/it) junto com o particípio passado do verbo principal para formar os Present Perfect e Past Perfect. Nesses casos, ele não significa "possuir", mas sim que uma ação foi concluída ou iniciou no passado e se conecta com o presente.
+
+- I have worked here for 5 years. (Eu trabalho / tenho trabalhado aqui há 5 anos.)
+
+- She has already finished the project. (Ela já finalizou o projeto.)
+
+- They haven't received the email yet. (Eles ainda não receberam o e-mail.)
+
+## 2.3 Expressando Obrigação (have to = ter que / precisar)
+
+Quando seguido da preposição to + verbo no infinitivo, have to ganha o sentido de dever ou obrigação (similar ao must).
+
+- I have to leave now. (Eu tenho que ir embora agora.)
+
+- He has to submit the report today. (Ele tem que entregar o relatório hoje.)
+
+- We don't have to pay for this. (Nós não precisamos / não temos que pagar por isso.)
+
 
