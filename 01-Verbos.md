@@ -25,3 +25,25 @@ Use o make quando você cria, constrói ou produz algo do zero — seja comida, 
 - Resultados Financeiros ou Abstratos: make money (ganhar/fazer dinheiro), make a mistake (cometer/fazer um erro), make progress (fazer progresso).
 
 💡 Exemplo: "Can you make a cup of coffee while I do the dishes?" (Você pode fazer uma xícara de café enquanto eu lavo a louça?)
+
+# 2. Have
+
+O verbo have é um dos mais importantes da língua inglesa porque desempenha três papéis fundamentais: ele pode ser um verbo principal (posse), um verbo auxiliar (tempos perfeitos) e parte de uma estrutura de obrigação (have to).
+
+## 2.1 Como Verbo Principal (Significado: Ter / Possuir)
+
+Indica posse, relacionamentos, características ou experiências.
+
+- Afirmativa: I have a car. (Eu tenho um carro.) / He has a new job. (Ele tem um emprego novo.)
+
+- Negativa: Requer o verbo auxiliar do/does.
+
+   - I don't have time. (Eu não tenho tempo.)
+
+   - She doesn't have a key. (Ela não tem uma chave.)
+
+- Interrogativa: Do you have any questions? (Você tem alguma dúvida?)
+
+💡 Nota: Em contextos informais (especialmente no inglês britânico), é muito comum usar have got com o mesmo sentido: "I've got a problem" = "I have a problem".
+
+
