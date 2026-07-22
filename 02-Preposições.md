@@ -1,6 +1,6 @@
-# In, On e At
+# 1. In, On e At
 
-## 1. Para Tempo (When?)
+## 1.1 Para Tempo (When?)
 
 | Preposição |	Quando usar |	Exemplos |
 |-----------|---------------|------------|
@@ -8,7 +8,7 @@
 |ON (Intermediário)	|Dias específicos, dias da semana e datas comemorativas/completas.|	on Monday, on July 22nd, on my birthday, on Christmas Day|
 |AT (Exato)|	Horas exatas e momentos específicos.	|at 5 o'clock, at midnight, at noon, at night|
 
-## Para Lugar (Where?)
+## 1.2 Para Lugar (Where?)
 
 |Preposição|	Quando usar|	Exemplos|
 |---------|---------------|-------------|
