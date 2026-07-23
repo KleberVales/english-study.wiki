@@ -108,7 +108,7 @@ Usa-se of the quando a coisa que vem depois é específica e conhecida no contex
 
    - The price of the ticket was high. (O preço do ingresso estava alto).
 
-## Posse com 's 
+## 2.3 Posse com 's 
 
 Em inglês, quando algo pertence a uma pessoa ou animal, é muito mais natural usar o 's em vez de of. O possuidor vem primeiro, recebe o 's, e a coisa possuída vem em seguida (sem o the).
 
