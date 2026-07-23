@@ -121,9 +121,9 @@ Em inglês, quando algo pertence a uma pessoa ou animal, é muito mais natural u
 
    - The engineer's laptop. (O notebook do engenheiro.)
 
-   - Se o possuidor estiver no plural e terminar em s, adiciona-se apenas o apóstrofo ':
+- Se o possuidor estiver no plural e terminar em s, adiciona-se apenas o apóstrofo ':
 
-      - My parents' house. (A casa dos meus pais.)
+   - My parents' house. (A casa dos meus pais.)
 
 
 
