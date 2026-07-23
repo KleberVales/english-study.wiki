@@ -78,5 +78,54 @@
 - I'm currently focused at the moment.* (Estou focado no momento.)
 - She is really good at solving problems. (Ela é muito boa em resolver problemas.)
 
+# 2. Of, Of the e 's
+
+## 2.1 of (de / do / da - Genérico ou Indefinido)
+
+Usa-se of sozinho quando nos referimos a algo genérico, sem especificar um objeto/item exato, ou para indicar origem, quantidade e material.
+
+- Exemplos de Quantidade / Conceito:
+
+   - A cup of coffee. (Uma xícara de café.)
+
+   - A group of developers. (Um grupo de desenvolvedores.)
+
+- Exemplos de Origem / Pertencimento Geral:
+
+   - The city of São Paulo. (A cidade de São Paulo.)
+
+   - A member of a team. (Um membro de um time.)
+
+## 2.2 of the (do / da / dos / das - Específico)
+
+Usa-se of the quando a coisa que vem depois é específica e conhecida no contexto (porque o artigo the especifica o objeto).
+
+- Exemplos com Coisas Específicas:
+
+   - The end of the book. (O fim do livro — um livro específico).
+
+   - The name of the application. (O nome da aplicação — aquela aplicação específica).
+
+   - The price of the ticket was high. (O preço do ingresso estava alto).
+
+## Posse com 's 
+
+Em inglês, quando algo pertence a uma pessoa ou animal, é muito mais natural usar o 's em vez de of. O possuidor vem primeiro, recebe o 's, e a coisa possuída vem em seguida (sem o the).
+
+- Com Pessoas (Mais Natural):
+
+   - My aunt's cake is delicious. (O bolo da minha tia é delicioso.)
+      - ❌ Evite: The cake of my aunt (soa artificial em inglês).
+
+   - John's car is new. (O carro do John.)
+
+   - The engineer's laptop. (O notebook do engenheiro.)
+
+   - Se o possuidor estiver no plural e terminar em s, adiciona-se apenas o apóstrofo ':
+
+      - My parents' house. (A casa dos meus pais.)
+
+
+
 
 
