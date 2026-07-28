@@ -1,54 +1,54 @@
-# 1. Make e do
+# 1. Make and do
 
-## 1.1 Quando usar DO (Executar / Realizar)
+## 1.1 When to use DO (Execute / Perform)
 
-Use o do para atividades do dia a dia, trabalhos, deveres ou tarefas repetitivas que não resultam em um objeto físico novo.
+Use the "do" for everyday activities, work, chores, or repetitive tasks that don't result in a new physical object.
 
-- Trabalhos e Tarefas: do homework (fazer lição de casa), do the dishes (lavar a louça), do a job (fazer um trabalho), do the laundry (lavar a roupa).
+- Tasks and Chores: do homework, do the dishes, do a job, do the laundry.
 
-- Atividades Gerais / Indefinidas: do something (fazer algo), do nothing (fazer nada), do everything (fazer tudo).
+- General/Undefined Activities: do something, do nothing, do everything.
 
-- Cuidados Pessoais / Exercícios: do exercise (fazer exercício), do my hair (arrumar o cabelo), do my nails (fazer as unhas).
+- Personal Care / Exercise: do exercise, do my hair, do my nails.
 
 💡 Exemplo: "I have to do my homework before I can watch TV." (Tenho que fazer minha lição de casa antes de ver TV.)
 
-## 1.2 Quando usar MAKE (Criar / Produzir)
+## 1.2 When to use MAKE (Create / Produce)
 
-Use o make quando você cria, constrói ou produz algo do zero — seja comida, um objeto, um som ou até uma reação emocional.
+Use "make" when you create, build, or produce something from scratch—be it food, an object, a sound, or even an emotional reaction.
 
-- Comida e Bebida: make coffee (fazer café), make dinner (fazer o jantar), make a cake (fazer um bolo).
+- Food and Drink: make coffee, make dinner, make a cake.
 
-- Comunicação e Sons: make a call (fazer uma ligação), make a joke (fazer uma piada), make noise (fazer barulho).
+- Communication and Sounds: make a call, make a joke, make noise.
 
-- Planos e Decisões: make a plan (fazer um plano), make a decision (tomar/fazer uma decisão), make a choice (fazer uma escolha).
+- Plans and Decisions: make a plan, make a decision, make a choice.
 
-- Resultados Financeiros ou Abstratos: make money (ganhar/fazer dinheiro), make a mistake (cometer/fazer um erro), make progress (fazer progresso).
+- Financial or Abstract Results: make money, make a mistake, make progress.
 
 💡 Exemplo: "Can you make a cup of coffee while I do the dishes?" (Você pode fazer uma xícara de café enquanto eu lavo a louça?)
 
 # 2. Have
 
-O verbo have é um dos mais importantes da língua inglesa porque desempenha três papéis fundamentais: ele pode ser um verbo principal (posse), um verbo auxiliar (tempos perfeitos) e parte de uma estrutura de obrigação (have to).
+The verb "have" is one of the most important in the English language because it plays three fundamental roles: it can be a main verb (possession), an auxiliary verb (perfect tenses), and part of an obligation structure (have to).
 
-## 2.1 Como Verbo Principal (Significado: Ter / Possuir)
+## 2.1 As a main verb (Meaning: To have / To possess)
 
-Indica posse, relacionamentos, características ou experiências.
+It indicates possession, relationships, characteristics, or experiences.
 
-- Afirmativa: I have a car. (Eu tenho um carro.) / He has a new job. (Ele tem um emprego novo.)
+- Affirmative: I have a car. / He has a new job.
 
-- Negativa: Requer o verbo auxiliar do/does.
+- Negative: Requires the auxiliary verb do/does.
 
    - I don't have time. (Eu não tenho tempo.)
 
    - She doesn't have a key. (Ela não tem uma chave.)
 
-- Interrogativa: Do you have any questions? (Você tem alguma dúvida?)
+- Interrogative: Do you have any questions? (Você tem alguma dúvida?)
 
-💡 Nota: Em contextos informais (especialmente no inglês britânico), é muito comum usar have got com o mesmo sentido: "I've got a problem" = "I have a problem".
+💡 Note: In informal contexts (especially in British English), it is very common to use "have got" with the same meaning: "I've got a problem" = "I have a problem".
 
-## 2.2 Como Verbo Auxiliar (Tempos Verbais Perfeitos)
+## 2.2 As an Auxiliary Verb (Perfect Verb Tenses)
 
-Usa-se o have (ou has para he/she/it) junto com o particípio passado do verbo principal para formar os Present Perfect e Past Perfect. Nesses casos, ele não significa "possuir", mas sim que uma ação foi concluída ou iniciou no passado e se conecta com o presente.
+The verb "have" (or "has" for he/she/it) is used together with the past participle of the main verb to form the Present Perfect and Past Perfect tenses. In these cases, it doesn't mean "to possess," but rather that an action was completed or started in the past and connects to the present.
 
 - I have worked here for 5 years. (Eu trabalho / tenho trabalhado aqui há 5 anos.)
 
@@ -56,9 +56,9 @@ Usa-se o have (ou has para he/she/it) junto com o particípio passado do verbo p
 
 - They haven't received the email yet. (Eles ainda não receberam o e-mail.)
 
-## 2.3 Expressando Obrigação (have to = ter que / precisar)
+## 2.3 Expressing Obligation (have to = to have to / to need)
 
-Quando seguido da preposição to + verbo no infinitivo, have to ganha o sentido de dever ou obrigação (similar ao must).
+When followed by the preposition "to" + verb in the infinitive, "have to" takes on the meaning of "must" or "obligation" (similar to "must").
 
 - I have to leave now. (Eu tenho que ir embora agora.)
 
