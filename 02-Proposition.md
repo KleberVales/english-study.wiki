@@ -47,84 +47,84 @@ It is used more broadly to connect centuries, years, seasons, months, and parts 
 - Public transportation: I usually read articles while I'm on the train. (Eu costumo ler artigos enquanto estou no trem.)
 - Motorcycles / Bikes: He likes to travel on his motorcycle. (Ele gosta de viajar de moto.)
 
-### 1.2.4 Tecnologia, Mídias e Eletrônicos
+### 1.2.4 Technology, Media and Electronics
 
-- Plataformas / Internet: I found this documentation on the website. (Encontrei essa documentação no site.)
-- Dispositivos / Redes: She posted the update on LinkedIn. (Ela postou a atualização no LinkedIn.)
-- Chamadas / Aparelhos: I am on the phone right now. (Estou no telefone agora.)
+- Platforms / Internet: I found this documentation on the website.
+- Devices / Networks: She posted the update on LinkedIn.
+- Calls / Devices: I am on the phone right now.
 
 ## 1.3 At
 
-### 1.3.1 Tempo (Horários Exatos e Momentos Específicos)
+### 1.3.1 Time (Exact Times and Specific Moments)
 
-- Horas no relógio: The meeting starts at 9 AM. (A reunião começa às 9h.)
-- Momentos do dia: I usually go for a run at noon. (Eu costumo ir correr ao meio-dia.)
-- Períodos fixos: I like to read at night before sleeping. (Eu gosto de ler à noite antes de dormir.)
+- Hours on the clock: The meeting starts at 9 AM.
+- Times of day: I usually go for a run at noon.
+- Fixed periods: I like to read at night before sleeping.
 
-### 1.3.2 Lugar (Pontos Exatos e Endereços Completos)
+### 1.3.2 Place (Exact Points and Complete Addresses)
 
-- Endereços com número: Our server room is located at 123 Tech Street. (Nossa sala de servidores fica na Rua Tech, nº 123.)
-- Pontos de referência / Locais específicos: I'll meet you at the bus stop. (Encontro você no ponto de ônibus.)
-- Posições exatas: Who is standing at the door? (Quem está parado na porta?)
+- Addresses with number: Our server room is located at 123 Tech Street. (Our server room is located at 123 Tech Street.)
+- Landmarks / Specific locations: I'll meet you at the bus stop. (I'll meet you at the bus stop.)
+- Exact positions: Who is standing at the door? (Who is standing at the door?)
 
-### 1.3.3 Locais Funcionais (Atividades Rotineiras e Eventos)
+### 1.3.3 Functional Locations (Routine Activities and Events)
 
-- Trabalho / Estudo: He is at work right now. (Ele está no trabalho agora.)
-- Eventos / Reuniões: We met at a tech conference last year. (Nos conhecemos em uma conferência de tecnologia no ano passado.)
-- Locais de serviços: I bought some groceries at the supermarket. (Comprei algumas coisas no supermercado.)
+- Work / Study: He is at work right now.
+- Events / Meetings: We met at a tech conference last year.
+- Service Locations: I bought some groceries at the supermarket.
 
-### 1.3.4 Expressões Úteis do Dia a Dia
+### 1.3.4 Useful Everyday Expressions
 
-- I'm currently focused at the moment.* (Estou focado no momento.)
+- I'm currently focused at the moment.* (Estou foco no momento.)
 - She is really good at solving problems. (Ela é muito boa em resolver problemas.)
 
 # 2. Of, Of the e 's
 
-## 2.1 of (de / do / da - Genérico ou Indefinido)
+## 2.1 of (of / from / of - Generic or Indefinite)
 
-Usa-se of sozinho quando nos referimos a algo genérico, sem especificar um objeto/item exato, ou para indicar origem, quantidade e material.
+"Of" is used alone when referring to something generic, without specifying an exact object/item, or to indicate origin, quantity, and material.
 
-- Exemplos de Quantidade / Conceito:
+- Examples of Quantity / Concept:
 
    - A cup of coffee. (Uma xícara de café.)
 
    - A group of developers. (Um grupo de desenvolvedores.)
 
-- Exemplos de Origem / Pertencimento Geral:
+- Examples of General Origin / Belonging:
 
    - The city of São Paulo. (A cidade de São Paulo.)
 
    - A member of a team. (Um membro de um time.)
 
-## 2.2 of the (do / da / dos / das - Específico)
+## 2.2 of the (do / da / dos / das - Specific)
 
-Usa-se of the quando a coisa que vem depois é específica e conhecida no contexto (porque o artigo the especifica o objeto).
+Use "of the" when the thing that follows is specific and known in the context (because the article "the" specifies the object).
 
-- Exemplos com Coisas Específicas:
+- Examples with Specific Things:
 
-   - The end of the book. (O fim do livro — um livro específico).
+   - The end of the book. (The end of the book — a specific book).
 
-   - The name of the application. (O nome da aplicação — aquela aplicação específica).
+   - The name of the application. (The name of the application — that specific application).
 
-   - The price of the ticket was high. (O preço do ingresso estava alto).
+   - The price of the ticket was high. (The price of the ticket was high).
 
-## 2.3 Posse com 's 
+## 2.3 Possession with 's
 
-Em inglês, quando algo pertence a uma pessoa ou animal, é muito mais natural usar o 's em vez de of. O possuidor vem primeiro, recebe o 's, e a coisa possuída vem em seguida (sem o the).
+In English, when something belongs to a person or animal, it is much more natural to use 's instead of 'of. The possessor comes first, receives the 's, and the possessed thing comes next (without the 'the').
 
-- Com Pessoas (Mais Natural):
+- With People (More Natural):
 
-   - My aunt's cake is delicious. (O bolo da minha tia é delicioso.)
-      - ❌ Evite: The cake of my aunt (soa artificial em inglês).
+   - My aunt's cake is delicious. (My aunt's cake is delicious.)
 
-   - John's car is new. (O carro do John.)
+   - ❌ Avoid: The cake of my aunt (sounds artificial in English).
 
-   - The engineer's laptop. (O notebook do engenheiro.)
+   - John's car is new. (John's car is new.)
 
-- Se o possuidor estiver no plural e terminar em s, adiciona-se apenas o apóstrofo ':
+   - The engineer's laptop. (The engineer's laptop.)
 
-   - My parents' house. (A casa dos meus pais.)
+- If the possessor is plural and ends in 's', only the apostrophe ' is added:
 
+   - My parents' house. (My parents' house.)
 
 
 
