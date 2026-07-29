@@ -2,50 +2,50 @@
 
 ## 1.1 In
 
-### 1.1.1 Tempo 
+### 1.1.1 Time
 
-É usado de forma mais ampla para conectar Séculos, anos, estações do ano, meses e partes do dia.
+It is used more broadly to connect centuries, years, seasons, months, and parts of the day.
 
-- Meses: My birthday is in July. (Meu aniversário é em julho.)
-- Anos: We started this project in 2026. (Nós começamos este projeto em 2026.)
-- Estações do ano: It gets very cold here in the winter. (Fica muito frio aqui no inverno.)
-- Partes do dia: I always study in the morning. (Eu sempre estudo de manhã.)
+- Months: My birthday is in July.
+- Years: We started this project in 2026.
+- Seasons: It gets very cold here in the winter.
+- Parts of the day: I always study in the morning.
 
-### 1.1.2 Lugar 
+### 1.1.2 Place
 
-- Cidades / Países: They live in Brazil. (Eles moram no Brasil.)
-- Espaços fechados / Interiores: The keys are in my bag. (As chaves estão dentro da minha bolsa.)
-- Cômodos: He is working in the office. (Ele está trabalhando no escritório.)
-- Veículos pequenos: Get in the car, let's go. (Entre no carro, vamos.)
+- Cities / Countries: They live in Brazil. (Eles moram no Brasil.)
+- Enclosed spaces / Interiors: The keys are in my bag. (As chaves estão dentro da minha bolsa.)
+- Rooms: He is working in the office. (Ele está trabalhando no escritório.)
+- Small vehicles: Get in the car, let's go. (Entre no carro, vamos.)
 
-### 1.1.3 Mídias Impressas e Conteúdos
+### 1.1.3 Printed Media and Content
 
-- Livros / Documentos: I read that story in a book. (Eu li essa história em um livro.)
-- Imagens: Who is that guy in the picture? (Quem é aquele cara na foto?)
+- Books / Documents: I read that story in a book. (Eu li essa história em um livro.)
+- Images: Who is that guy in the picture? (Quem é aquele cara na foto?)
 
-### 1.1.4 Frases Úteis do Dia a Dia
+### 1.1.4 Useful Everyday Phrases
 
 - I’ll be back in 10 minutes. (Eu volto em 10 minutos.)
 - She is in a meeting right now. (Ela está em uma reunião agora.)
 
 ## 1.2 On
 
-### 1.2.1 Tempo (Dias da Semana, Datas e Dias Especiais)
+### 1.2.1 Time (Days of the Week, Dates and Special Days)
 
-- Dias da semana: I have a team sync on Monday. (Tenho uma reunião de alinhamento na segunda-feira.)
-- Datas completas: The event will take place on July 22nd. (O evento acontecerá no dia 22 de julho.)
-- Dias especiais: What are you planning to do on your birthday? (O que você planeja fazer no seu aniversário?)
+- Days of the week: I have a team sync on Monday. (I have a team alignment meeting on Monday.)
+- Complete dates: The event will take place on July 22nd. (The event will take place on July 22nd.)
+- Special days: What are you planning to do on your birthday? (What are you planning to do on your birthday?)
 
-### 1.2.2 Lugar (Superfícies e Vias sem Número)
+### 1.2.2 Place (Surfaces and Streets without Numbers)
 
-- Superfícies: Put the laptop on the desk. (Coloque o notebook em cima da mesa.)
-- Paredes / Níveis: There is a big map on the wall. (Tem um mapa grande na parede.)
-- Ruas e Avenidas: Our main office is located on Paulista Avenue. (Nosso escritório principal fica na Avenida Paulista.)
+- Surfaces: Put the laptop on the desk.
+- Walls / Levels: There is a big map on the wall.
+- Streets and Avenues: Our main office is located on Paulista Avenue.
 
-### 1.2.3 Transporte Público e Veículos de Duas Rodas
+### 1.2.3 Public Transportation and Two-Wheeled Vehicles
 
-- Transporte coletivo: I usually read articles while I'm on the train. (Eu costumo ler artigos enquanto estou no trem.)
-- Motos / Bikes: He likes to travel on his motorcycle. (Ele gosta de viajar de moto.)
+- Public transportation: I usually read articles while I'm on the train. (Eu costumo ler artigos enquanto estou no trem.)
+- Motorcycles / Bikes: He likes to travel on his motorcycle. (Ele gosta de viajar de moto.)
 
 ### 1.2.4 Tecnologia, Mídias e Eletrônicos
 
