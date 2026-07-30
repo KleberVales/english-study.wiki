@@ -126,6 +126,19 @@ In English, when something belongs to a person or animal, it is much more natura
 
    - My parents' house. (My parents' house.)
 
+# 3. To and for
+
+# 4. this and these
+
+## 4.1 Of that
+## 4.2 Of these
+
+# 5. By
+
+
+
+
+
 
 
 
