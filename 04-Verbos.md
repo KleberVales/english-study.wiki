@@ -28,8 +28,31 @@ Use "make" when you create, build, or produce something from scratch—be it foo
 
 # 2. Have
 
-## Obligation
 ## Possession
+## Obligation
+
+Here are 10 sentences using "have to" for obligation:
+
+1. I **have to** wake up early tomorrow for work.
+2. She **has to** finish her homework before dinner.
+3. We **have to** submit the report by Friday.
+4. Do you **have to** leave so soon?
+5. He **has to** take medicine three times a day.
+6. They **had to** cancel the trip because of the storm.
+7. You **don't have to** bring anything; we have everything ready.
+8. I **had to** wait two hours at the airport.
+9. Students **have to** wear a uniform at this school.
+10. We **will have to** find another solution if this doesn't work.
+
+Quick notes on the grammar:
+- **Structure**: subject + have/has/had + to + base verb
+- **Present**: have to (I, you, we, they) / has to (he, she, it)
+- **Past**: had to (same for all subjects)
+- **Future**: will have to
+- **Negative** (⚠️ important): "don't have to" means **it's not necessary** — not "you're not allowed to" (that would be *mustn't*)
+- ❌ I have to *going* → ✅ I have to *go* (always base form after "to")
+
+
 ## Perfect tenses
 
 
