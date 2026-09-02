@@ -10,7 +10,7 @@ Use the "do" for everyday activities, work, chores, or repetitive tasks that don
 
 - Personal Care / Exercise: do exercise, do my hair, do my nails.
 
-💡 Exemplo: "I have to do my homework before I can watch TV." (Tenho que fazer minha lição de casa antes de ver TV.)
+Exemplo: "I have to do my homework before I can watch TV." (Tenho que fazer minha lição de casa antes de ver TV.)
 
 ## 1.2 When to use MAKE (Create / Produce)
 
@@ -24,7 +24,7 @@ Use "make" when you create, build, or produce something from scratch—be it foo
 
 - Financial or Abstract Results: make money, make a mistake, make progress.
 
-💡 Exemplo: "Can you make a cup of coffee while I do the dishes?" (Você pode fazer uma xícara de café enquanto eu lavo a louça?)
+Exemplo: "Can you make a cup of coffee while I do the dishes?" (Você pode fazer uma xícara de café enquanto eu lavo a louça?)
 
 # 2. Have
 
@@ -49,8 +49,8 @@ Quick notes on the grammar:
 - **Present**: have to (I, you, we, they) / has to (he, she, it)
 - **Past**: had to (same for all subjects)
 - **Future**: will have to
-- **Negative** (⚠️ important): "don't have to" means **it's not necessary** — not "you're not allowed to" (that would be *mustn't*)
-- ❌ I have to *going* → ✅ I have to *go* (always base form after "to")
+- **Negative** (important): "don't have to" means **it's not necessary** — not "you're not allowed to" (that would be *mustn't*)
+- I have to *going* → I have to *go* (always base form after "to")
 
 
 ## Perfect tenses
