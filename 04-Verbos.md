@@ -29,6 +29,17 @@ Exemplo: "Can you make a cup of coffee while I do the dishes?" (Você pode fazer
 # 2. Have
 
 ## Possession
+
+- She has two brothers and one sister.
+- They have a beautiful house by the beach.
+- Do you have a pen I could borrow?
+- He doesn't have much free time these days.
+- We have a meeting at 3 PM.
+- My grandmother has a lot of old photographs.
+- I had a bicycle when I was young, but I sold it.
+- Does your school have a swimming pool?
+- They have three cats and a dog at home.
+
 ## Obligation
 
 Here are 10 sentences using "have to" for obligation:
