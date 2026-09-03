@@ -58,15 +58,14 @@ Used for wishing someone would change a behavior (not for yourself)
 
 ## 1.2 Phrases
 
-1. If I had more time, I **would** travel around the world.
-2. She said she **would** call me later tonight.
-3. **Would** you like some coffee?
-4. I **would** never lie to you.
-5. When I was a child, I **would** play outside every afternoon.
-6. He **would** have finished the project if he'd had more resources.
-7. **Would** you mind closing the window?
-8. They **would** often visit their grandparents on weekends.
-9. I **would** rather stay home tonight than go to the party.
-10. If she studied harder, she **would** pass the exam easily.
+- They would often visit their grandparents on weekends.
+- I would rather stay home tonight than go to the party.
+- If she called me, I would answer immediately.
+- He said he would finish the project by Monday.
+- Would you mind opening the door for me?
+- When we were kids, we would ride our bikes all day.
+- I would have gone to the party if I'd been invited.
+- I would rather read a book than watch TV tonight.
+- If I had known, I would have told you sooner.
 
 
