@@ -66,4 +66,46 @@ Quick notes on the grammar:
 
 ## Perfect tenses
 
+**Present Perfect** (have/has + past participle)
+1. I **have finished** my homework.
+2. She **has cleaned** the entire house.
+3. We **have traveled** to five different countries.
+4. He **has written** three books so far.
+5. They **have moved** to a new apartment.
+6. I **have never tried** sushi before.
+7. Has she **called** you back yet?
+8. We **haven't decided** where to go on vacation.
+9. My parents **have been** married for 25 years.
+10. He **has just arrived** at the airport.
+
+**Present Perfect Continuous** (have/has been + verb-ing)
+11. I **have been learning** Spanish for two years.
+12. She **has been working** here since January.
+13. They **have been renovating** their house all summer.
+14. It **has been snowing** since last night.
+15. We **have been waiting** for the bus for twenty minutes.
+16. He **has been feeling** tired lately.
+
+**Past Perfect** (had + past participle)
+17. I **had finished** dinner before he called.
+18. She **had already left** when I got there.
+19. We **had never seen** such a beautiful sunset before.
+20. He **had studied** medicine before switching careers.
+21. They **had lived** in Rome for a year before moving to Milan.
+22. I realized I **had left** my wallet at home.
+
+**Past Perfect Continuous** (had been + verb-ing)
+23. She **had been cooking** all afternoon before the guests arrived.
+24. I **had been living** there for years before I noticed the old house next door.
+25. He **had been driving** for hours when the storm started.
+
+**Future Perfect** (will have + past participle)
+26. By next year, I **will have finished** my degree.
+27. She **will have completed** the training by June.
+28. By tomorrow, they **will have painted** the whole house.
+
+**Future Perfect Continuous** (will have been + verb-ing)
+29. By December, I **will have been working** here for five years.
+30. By the time she turns 30, she **will have been playing** piano for 20 years.
+
 
