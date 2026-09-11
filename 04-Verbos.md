@@ -68,17 +68,6 @@ Quick notes on the grammar:
 
 **Present Perfect** (have/has + past participle)
 
-1. I **have finished** my homework.
-2. She **has cleaned** the entire house.
-3. We **have traveled** to five different countries.
-4. He **has written** three books so far.
-5. They **have moved** to a new apartment.
-6. I **have never tried** sushi before.
-7. Has she **called** you back yet?
-8. We **haven't decided** where to go on vacation.
-9. My parents **have been** married for 25 years.
-10. He **has just arrived** at the airport.
-
 **Present Perfect Continuous** (have/has been + verb-ing)
 
 He has been feeling tired lately.
