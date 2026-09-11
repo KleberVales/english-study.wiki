@@ -81,12 +81,11 @@ Quick notes on the grammar:
 
 **Present Perfect Continuous** (have/has been + verb-ing)
 
-11. I **have been learning** Spanish for two years.
-12. She **has been working** here since January.
-13. They **have been renovating** their house all summer.
-14. It **has been snowing** since last night.
-15. We **have been waiting** for the bus for twenty minutes.
-16. He **has been feeling** tired lately.
+He has been feeling tired lately.
+
+They have been renovating their house all summer.
+
+It has been snowing since last night.
 
 **Past Perfect** (had + past participle)
 
