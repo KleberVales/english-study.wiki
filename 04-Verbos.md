@@ -4,27 +4,49 @@
 
 Use the "do" for everyday activities, work, chores, or repetitive tasks that don't result in a new physical object.
 
-- Tasks and Chores: do homework, do the dishes, do a job, do the laundry.
+- I usually do the dishes right after finishing dinner.
 
-- General/Undefined Activities: do something, do nothing, do everything.
+- Make sure to do your best on the exam tomorrow.
 
-- Personal Care / Exercise: do exercise, do my hair, do my nails.
+- She goes to the gym every morning to do some exercise.
 
-Exemplo: "I have to do my homework before I can watch TV." (Tenho que fazer minha lição de casa antes de ver TV.)
+- Can you do me a favor and hold this bag for a second?
+
+- The stormy weather might do some damage to the roof.
+
+- He spent all afternoon doing his homework in the library.
+
+- Regular maintenance will do wonders for your car's engine life.
+
+- I need to go to the supermarket to do the grocery shopping.
+
+- She is going to do her hair before the event starts.
+
+- It doesn't matter if you win or lose, as long as you do the right thing.
 
 ## 1.2 When to use MAKE (Create / Produce)
 
 Use "make" when you create, build, or produce something from scratch—be it food, an object, a sound, or even an emotional reaction.
 
-- Food and Drink: make coffee, make dinner, make a cake.
+- I need to make a decision about my career before the end of the month.
 
-- Communication and Sounds: make a call, make a joke, make noise.
+- Could you make a quick phone call to confirm our dinner reservation?
 
-- Plans and Decisions: make a plan, make a decision, make a choice.
+- Don't worry about making mistakes; they are an essential part of the learning process.
 
-- Financial or Abstract Results: make money, make a mistake, make progress.
+- My grandmother always makes fresh bread from scratch every Sunday morning.
 
-Exemplo: "Can you make a cup of coffee while I do the dishes?" (Você pode fazer uma xícara de café enquanto eu lavo a louça?)
+- She tried her best to make a good impression during the job interview.
+
+- The loud noise outside is starting to make me feel anxious.
+
+- We need to make plans for our upcoming vacation to Italy.
+
+- His funny jokes always make me laugh, even on a bad day.
+
+- Can you make space on the table for these boxes?
+
+- Hard work and dedication will make a huge difference in your results.
 
 # 2. Have
 
