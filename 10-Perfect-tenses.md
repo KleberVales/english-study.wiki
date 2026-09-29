@@ -1,19 +1,16 @@
 # Perfect tenses
 
-Here are 30 more sentences using "have" in Perfect tenses:
-
 ## Present Perfect (have/has + past participle)
 
-1. I **have read** that novel twice.
-2. She **has forgotten** her umbrella again.
-3. We **have booked** our flights for December.
-4. He **has broken** his arm playing basketball.
-5. They **have opened** a new restaurant downtown.
-6. I **haven't finished** packing yet.
-7. Has your brother **graduated** from college?
-8. We **have known** each other since childhood.
-9. She **has taken** the exam three times already.
-10. The company **has grown** significantly this year.
+Affirmative
+- I have worked here for five years.
+- She has visited Japan twice.
+- They have finished the project.
+
+Negative
+- I haven't worked here for five years.
+- She hasn't visited Japan yet.
+- They haven't finished the project yet.
 
 ## Present Perfect Continuous (have/has been + verb-ing)
 
