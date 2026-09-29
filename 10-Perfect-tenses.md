@@ -14,32 +14,48 @@ Negative
 
 ## Present Perfect Continuous (have/has been + verb-ing)
 
-11. I **have been thinking** about changing careers.
-12. She **has been practicing** piano every day this month.
-13. They **have been arguing** about the same issue for weeks.
-14. It **has been getting** colder every day.
-15. We **have been planning** this trip since January.
-16. He **has been coughing** for a few days now.
+Affirmative
+- I have been studying English all morning.
+- She has been waiting for the bus for 30 minutes.
+- They have been working on this project since last week.
+
+Negative
+- I haven't been studying English all morning.
+- She hasn't been waiting for the bus for 30 minutes.
+- They haven't been working on this project since last week.
 
 ## Past Perfect (had + past participle)
 
-17. She **had cooked** dinner before her husband got home.
-18. I **had never traveled** abroad before that summer.
-19. They **had sold** the house before they found a new one.
-20. He **had already left** the party when we arrived.
-21. We **had finished** the project long before the deadline.
-22. I **had forgotten** her birthday completely.
-23. The store **had closed** by the time we got there.
+Affirmative
+- The train had left when I arrived at the station.
+- She had finished the report before the meeting started.
+- They had seen that movie before we recommended it.
+
+Negative
+- The train hadn't left when I arrived at the station.
+- She hadn't finished the report before the meeting started.
+- They hadn't seen that movie before we recommended it.
 
 ## Past Perfect Continuous (had been + verb-ing)
 
-24. She **had been studying** for hours when she finally took a break.
-25. They **had been dating** for three years before getting engaged.
-26. I **had been working** there for six months when they promoted me.
-27. He **had been waiting** outside for a long time before the doors opened.
+Affirmative
+- I had been working at that company for five years before I quit.
+- She had been waiting for two hours when the bus finally arrived.
+- It had been raining all night, so the street was completely wet.
+
+Negative
+- I hadn't been working at that company for very long before I quit.
+- She hadn't been waiting for long when the bus finally arrived.
+- It hadn't been raining before we left the house.
 
 ## Future Perfect (will have + past participle)
 
-28. By this time next week, we **will have moved** into our new house.
-29. She **will have written** ten articles by the end of the month.
-30. By age 40, he **will have worked** in three different countries.
+Affirmative
+- By 5 PM, I will have finished the project.
+- They will have arrived at the hotel by the time you call.
+- She will have graduated from university by next year.
+
+Negative
+- By 5 PM, I won't have finished the project.
+- They won't have arrived at the hotel by the time you call.
+- She won't have graduated from university by next year.
