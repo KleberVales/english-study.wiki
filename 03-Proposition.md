@@ -75,49 +75,36 @@
 
 ## 2.1 of (of / from / of - Generic or Indefinite)
 
-"Of" is used alone when referring to something generic, without specifying an exact object/item, or to indicate origin, quantity, and material.
+### Examples of Quantity / Concept:
 
-- Examples of Quantity / Concept:
+- A cup of coffee. 
+- A group of developers. 
 
-   - A cup of coffee. (Uma xícara de café.)
+### Examples of General Origin / Belonging:
 
-   - A group of developers. (Um grupo de desenvolvedores.)
-
-- Examples of General Origin / Belonging:
-
-   - The city of São Paulo. (A cidade de São Paulo.)
-
-   - A member of a team. (Um membro de um time.)
+- The city of São Paulo. 
+- A member of a team. 
 
 ## 2.2 of the (do / da / dos / das - Specific)
 
-Use "of the" when the thing that follows is specific and known in the context (because the article "the" specifies the object).
+### Examples with Specific Things:
 
-- Examples with Specific Things:
-
-   - The end of the book. (The end of the book — a specific book).
-
-   - The name of the application. (The name of the application — that specific application).
-
-   - The price of the ticket was high. (The price of the ticket was high).
+- The end of the book. (The end of the book — a specific book).
+- The name of the application. (The name of the application — that specific application).
+- The price of the ticket was high. (The price of the ticket was high).
 
 ## 2.3 Possession with 's
 
-In English, when something belongs to a person or animal, it is much more natural to use 's instead of 'of. The possessor comes first, receives the 's, and the possessed thing comes next (without the 'the').
+### With People (More Natural):
 
-- With People (More Natural):
+- My aunt's cake is delicious. (My aunt's cake is delicious.)
+- ❌ Avoid: The cake of my aunt (sounds artificial in English).
+- John's car is new. (John's car is new.)
+- The engineer's laptop. (The engineer's laptop.)
 
-   - My aunt's cake is delicious. (My aunt's cake is delicious.)
+### If the possessor is plural and ends in 's', only the apostrophe ' is added:
 
-   - ❌ Avoid: The cake of my aunt (sounds artificial in English).
-
-   - John's car is new. (John's car is new.)
-
-   - The engineer's laptop. (The engineer's laptop.)
-
-- If the possessor is plural and ends in 's', only the apostrophe ' is added:
-
-   - My parents' house. (My parents' house.)
+- My parents' house. (My parents' house.)
 
 # 3. To and for
 
