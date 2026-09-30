@@ -2,31 +2,24 @@
 
 ## 1.1 In
 
-### 1.1.1 Time
+### Time
 
-It is used more broadly to connect centuries, years, seasons, months, and parts of the day.
+- My birthday is in July.
+- We started this project in 2026.
+- It gets very cold here in the winter.
+- I always study in the morning.
 
-- Months: My birthday is in July.
-- Years: We started this project in 2026.
-- Seasons: It gets very cold here in the winter.
-- Parts of the day: I always study in the morning.
+### Place
 
-### 1.1.2 Place
+- They live in Brazil. 
+- The keys are in my bag. 
+- He is working in the office. 
+- Get in the car, let's go. 
 
-- Cities / Countries: They live in Brazil. (Eles moram no Brasil.)
-- Enclosed spaces / Interiors: The keys are in my bag. (As chaves estão dentro da minha bolsa.)
-- Rooms: He is working in the office. (Ele está trabalhando no escritório.)
-- Small vehicles: Get in the car, let's go. (Entre no carro, vamos.)
+### Printed Media and Content
 
-### 1.1.3 Printed Media and Content
-
-- Books / Documents: I read that story in a book. (Eu li essa história em um livro.)
-- Images: Who is that guy in the picture? (Quem é aquele cara na foto?)
-
-### 1.1.4 Useful Everyday Phrases
-
-- I’ll be back in 10 minutes. (Eu volto em 10 minutos.)
-- She is in a meeting right now. (Ela está em uma reunião agora.)
+- I read that story in a book. 
+- Who is that guy in the picture? 
 
 ## 1.2 On
 
