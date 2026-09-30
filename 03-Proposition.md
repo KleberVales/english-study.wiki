@@ -73,21 +73,21 @@
 
 # 2. Of, Of the e 's
 
-## 2.1 of (of / from / of - Generic or Indefinite)
+## 2.1 of 
 
-### Examples of Quantity / Concept:
+### Quantity
 
 - A cup of coffee. 
 - A group of developers. 
 
-### Examples of General Origin / Belonging:
+### General Origin / Belonging:
 
 - The city of São Paulo. 
 - A member of a team. 
 
-## 2.2 of the (do / da / dos / das - Specific)
+## 2.2 of the 
 
-### Examples with Specific Things:
+### Specific Things:
 
 - The end of the book. (The end of the book — a specific book).
 - The name of the application. (The name of the application — that specific application).
@@ -97,10 +97,9 @@
 
 ### With People (More Natural):
 
-- My aunt's cake is delicious. (My aunt's cake is delicious.)
-- ❌ Avoid: The cake of my aunt (sounds artificial in English).
-- John's car is new. (John's car is new.)
-- The engineer's laptop. (The engineer's laptop.)
+- My aunt's cake is delicious. 
+- John's car is new. 
+- The engineer's laptop. 
 
 ### If the possessor is plural and ends in 's', only the apostrophe ' is added:
 
