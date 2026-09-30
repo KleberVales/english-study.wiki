@@ -23,53 +23,53 @@
 
 ## 1.2 On
 
-### 1.2.1 Time (Days of the Week, Dates and Special Days)
+### Time (Days of the Week, Dates and Special Days)
 
-- Days of the week: I have a team sync on Monday. (I have a team alignment meeting on Monday.)
-- Complete dates: The event will take place on July 22nd. (The event will take place on July 22nd.)
-- Special days: What are you planning to do on your birthday? (What are you planning to do on your birthday?)
+- I have a team sync on Monday. (I have a team alignment meeting on Monday.)
+- The event will take place on July 22nd. (The event will take place on July 22nd.)
+- What are you planning to do on your birthday? (What are you planning to do on your birthday?)
 
-### 1.2.2 Place (Surfaces and Streets without Numbers)
+### Place (Surfaces and Streets without Numbers)
 
-- Surfaces: Put the laptop on the desk.
-- Walls / Levels: There is a big map on the wall.
-- Streets and Avenues: Our main office is located on Paulista Avenue.
+- Put the laptop on the desk.
+- There is a big map on the wall.
+- Our main office is located on Paulista Avenue.
 
-### 1.2.3 Public Transportation and Two-Wheeled Vehicles
+### Public Transportation and Two-Wheeled Vehicles
 
-- Public transportation: I usually read articles while I'm on the train. (Eu costumo ler artigos enquanto estou no trem.)
-- Motorcycles / Bikes: He likes to travel on his motorcycle. (Ele gosta de viajar de moto.)
+- I usually read articles while I'm on the train. 
+- He likes to travel on his motorcycle. 
 
-### 1.2.4 Technology, Media and Electronics
+### Technology, Media and Electronics
 
-- Platforms / Internet: I found this documentation on the website.
-- Devices / Networks: She posted the update on LinkedIn.
-- Calls / Devices: I am on the phone right now.
+- I found this documentation on the website.
+- She posted the update on LinkedIn.
+- I am on the phone right now.
 
 ## 1.3 At
 
-### 1.3.1 Time (Exact Times and Specific Moments)
+### Time (Exact Times and Specific Moments)
 
-- Hours on the clock: The meeting starts at 9 AM.
-- Times of day: I usually go for a run at noon.
-- Fixed periods: I like to read at night before sleeping.
+- The meeting starts at 9 AM.
+- I usually go for a run at noon.
+- I like to read at night before sleeping.
 
-### 1.3.2 Place (Exact Points and Complete Addresses)
+### Place (Exact Points and Complete Addresses)
 
-- Addresses with number: Our server room is located at 123 Tech Street. (Our server room is located at 123 Tech Street.)
-- Landmarks / Specific locations: I'll meet you at the bus stop. (I'll meet you at the bus stop.)
-- Exact positions: Who is standing at the door? (Who is standing at the door?)
+- Our server room is located at 123 Tech Street. 
+- I'll meet you at the bus stop. 
+- Who is standing at the door? 
 
-### 1.3.3 Functional Locations (Routine Activities and Events)
+### Functional Locations (Routine Activities and Events)
 
-- Work / Study: He is at work right now.
-- Events / Meetings: We met at a tech conference last year.
-- Service Locations: I bought some groceries at the supermarket.
+- He is at work right now.
+- We met at a tech conference last year.
+- I bought some groceries at the supermarket.
 
-### 1.3.4 Useful Everyday Expressions
+### Useful Everyday Expressions
 
-- I'm currently focused at the moment.* (Estou foco no momento.)
-- She is really good at solving problems. (Ela é muito boa em resolver problemas.)
+- I'm currently focused at the moment.
+- She is really good at solving problems. 
 
 # 2. Of, Of the e 's
 
