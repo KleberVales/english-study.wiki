@@ -1,4 +1,4 @@
-# 1. In, On e At
+# 1. In, On and At
 
 ## 1.1 In
 
