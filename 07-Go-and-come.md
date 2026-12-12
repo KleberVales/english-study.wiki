@@ -17,3 +17,35 @@ future:
 - We are going to go to the supermarket tonight.
 - They will go to the beach next holiday.
 
+# COMe
+
+Movement towards the speaker or listener.
+
+- Come here.
+- I'll come to your house at 8.
+- Are you coming to the party? 
+
+Origin (come from)
+
+- She comes from Brazil. 
+- Where do you come from? 
+
+Arrive / happen
+
+- Summer is coming. 
+- Christmas comes in December. 
+
+To become / to turn into
+
+- My dream came true. 
+- The knot came loose. 
+
+Position or order
+
+- Monday comes before Tuesday. 
+- She came first in the race. 
+
+Being available
+
+- This shirt comes in three sizes.
+
