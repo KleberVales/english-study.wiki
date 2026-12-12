@@ -17,7 +17,7 @@ future:
 - We are going to go to the supermarket tonight.
 - They will go to the beach next holiday.
 
-# COMe
+# Come
 
 Movement towards the speaker or listener.
 
